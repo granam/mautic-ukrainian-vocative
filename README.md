@@ -20,6 +20,8 @@ for unwanted formatting
 - a patronymic after the name is converted too, `[Оксана Любомирівна|vocative]` = `Оксано Любомирівно`, and so is
 *пан* or *пані* before it, `[пані Олена|vocative]` = `пані Олено`. Other words, a family name for example, stay as they
 are, unless it ends like a patronymic, such as *Андрухович*
+- a note in brackets is left out, `[Олександр (VIP)|vocative]` = `Олександре`, and so is one in square brackets
+- formatting stays, `[<b>Олександр</b>|vocative]` = `<b>Олександре</b>`, but an alias replaces the name with its formatting
 - you can use it even in the subject of your email
 - it works also if Mautic sends emails in batches, as it does with Amazon SES, SparkPost or Mailjet
 - names in the Latin script, such as *Oleksandr*, are left as they are and without an alias, because their gender is not
